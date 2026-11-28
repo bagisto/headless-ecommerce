@@ -54,7 +54,7 @@ class ReviewMutation extends Controller
             'title'         => 'required',
             'product_id'    => 'required',
             'attachments'   => 'array',
-            'attachments.*' => 'nullable|file|mimetypes:image/*,video/*',
+            'attachments.*' => 'nullable|file|mimetypes:image/bmp,image/gif,image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime,video/x-msvideo,video/ogg',
         ]);
 
         try {
